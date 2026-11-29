@@ -40,13 +40,18 @@ Result due ~2026-12-15. Opens 2026-11-29T00:00:00Z.
 
 - [x] Repo created + pushed: commit 08566d6135e573666a0a5aeea1f3e9766192031d
       (verified via git ls-remote), public, MIT, created 2026-11-29T00:04:49Z
-- [ ] Kit bundle + check (this run): bundle with builder session
-      ~/agents/agent-788878a1-e6a2-4573-baaf-9e9ab4a15188/sessions/788878a1-e6a2-4573-baaf-9e9ab4a15188.jsonl
-      + parent session 4c1479f0-b1e4-41ca-afae-7d0b5ce7013c, --muse-usage with
-      the parent usage row (builder rows not written until run completes;
-      1 parent row found via muse.db).
-- [ ] Submit if check is 0 FAIL; record submission ID + claim code ONLY in
-      ~/workspace/makefun/submissions-2026-11-13.md. NEVER claim any prize.
+- [x] Kit bundle + check (this run): bundle
+      ~/workspace/makefun/bundle-news-image-20261129.tar.gz (163,524 bytes,
+      sha256 3d4209bf72eb8fbb99bc6494da5419bd9562774c3616517ff6789b238452eafc)
+      with builder session only (parent session not picked up by
+      --parent-session from this subagent run; 1 usage row read, 0 attached).
+- [x] Kit check on that exact bundle: 13 passed, 1 FAILED, 5 skipped,
+      5 at-submission. thinking_reproduces PASSES (44.1% authored, 155/351
+      lines; entrypoint main.py 106 authored lines). ONLY failure:
+      thinking_priced (0 usage rows on the builder session) — NOT fixable
+      from this subagent: builder usage rows are written only once this run
+      completes. DO NOT submit this bundle.
+- [ ] PARENT HANDOFF below: re-bundle (top-level agent) + re-check + submit.
 
 ## NOTE on thinking_priced
 
